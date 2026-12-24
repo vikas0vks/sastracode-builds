@@ -12,7 +12,6 @@
   <a href="https://github.com/vikas0vks/sastracode-builds/releases/latest">
     <img src="https://img.shields.io/badge/download-latest%20release-22D3EE?cb=2&style=for-the-badge" alt="Download the latest release" />
   </a>
-  <img src="https://img.shields.io/badge/auto-built-on%20push-818CF8?cb=2&style=for-the-badge" alt="Auto built on push" />
   <a href="https://github.com/vikas0vks"><img src="https://img.shields.io/badge/by-vikas0vks-181717?cb=2&style=for-the-badge&logo=github" alt="By vikas0vks" /></a>
 </p>
 
@@ -39,6 +38,10 @@ SastraCode is sideload-only and is not distributed through an application store.
 - Live streaming of reasoning, replies, code writes, and command output
 - Tool management from the chat with `/` commands (MCP servers, SSH hosts, skills, automations)
 - Scheduled tasks that run even when the app is closed
+- Web search through the AI provider you chat with, with free sources as a fallback
+- A browser with tabs, bookmarks, downloads and an inspector, which the agent can also drive
+- Approvals, answers and new messages straight from the notification
+- Phone control: the agent can look at the screen, tap and type (needs root)
 - Context metering and compaction for long sessions
 - Bring-your-own model endpoints (OpenAI-compatible or Anthropic-compatible, plus local servers such
   as Ollama that need no key)
